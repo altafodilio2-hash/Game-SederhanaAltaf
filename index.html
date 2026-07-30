@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEON RUSH — Balapan Malam</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="420" height="700"></canvas>
+
+  <div id="hud">
+    <div><span class="label">JARAK</span><span class="val" id="scoreVal">0</span></div>
+    <div style="text-align:right;"><span class="label">TERBAIK</span><span class="val" id="bestVal">0</span></div>
+  </div>
+
+  <div id="overlay">
+    <h1>NEON RUSH</h1>
+    <p>Hindari mobil lain. Kumpulkan jarak sejauh mungkin.</p>
+    <div class="big-score" id="finalScoreLine" style="display:none;"></div>
+    <button id="startBtn">MULAI ▸</button>
+  </div>
+
+  <div id="controls-hint">◂ ▸ ATAU A / D ATAU SENTUH KIRI-KANAN LAYAR</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
